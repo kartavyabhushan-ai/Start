@@ -1,0 +1,17 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+    <article>
+        <h2>{{ post.title }}</h2>
+        <p class="date">Published on {{ post.created_at|date:"F d, Y" }} by {{ post.author }}</p>
+        <p>{{ post.content|linebreaksbr }}</p>
+        <div class="tags">
+            <strong>Tags:</strong>
+            {% for tag in post.tags.all %}
+                <span class="tag">{{ tag.name }}</span>
+            {% empty %}
+                <span>No tags.</span>
+            {% endfor %}
+        </div>
+    </article>
+{% endblock %}
