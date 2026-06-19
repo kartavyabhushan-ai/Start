@@ -1,0 +1,5 @@
+smartapi-python
+pyotp
+gspread
+google-auth
+python-dotenv
