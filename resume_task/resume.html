@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Manish Kumar</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Times New Roman", Times, serif;
+            line-height: 1.4;
+            background-color: #f3f4f6;
+            color: #000;
+            font-size: 11pt;
+            padding: 20px;
+        }
+
+        /* A4 Page Styling for Print */
+        .page {
+            background: white;
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 15mm 20mm; /* Standard margins */
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        h1 {
+            text-transform: uppercase;
+            font-size: 18pt;
+            font-weight: bold;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+            border-bottom: 2px solid #333;
+            display: inline-block;
+            padding-bottom: 2px;
+        }
+
+        .header-details {
+            margin-top: 10px;
+            font-size: 11pt;
+        }
+
+        /* Photo Styling */
+        .profile-photo {
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: 35mm; /* Passport size approx */
+            height: 45mm;
+            border: 1px solid #ccc;
+            object-fit: cover;
+            background-color: #eee;
+        }
+
+        /* Placeholder text for photo if image breaks */
+        .profile-photo:after {
+            content: "Paste Photo Here";
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            font-size: 10px;
+            color: #666;
+            text-align: center;
+        }
+
+        /* Headings */
+        h2 {
+            font-size: 12pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            background-color: #e0e0e0;
+            padding: 3px 5px;
+            margin-top: 15px;
+            margin-bottom: 10px;
+            border-left: 4px solid #333;
+        }
+
+        /* Content Sections */
+        .section {
+            margin-bottom: 12px;
+        }
+
+        p {
+            margin-bottom: 5px;
+            text-align: justify;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+            font-size: 10.5pt;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 4px 8px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        td.center {
+            text-align: center;
+        }
+
+        /* Lists */
+        ul {
+            margin-left: 25px;
+            margin-bottom: 10px;
+        }
+
+        li {
+            margin-bottom: 2px;
+        }
+
+        /* Footer/Declaration */
+        .declaration {
+            margin-top: 30px;
+        }
+
+        .signature-block {
+            margin-top: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .place-date p {
+            margin-bottom: 5px;
+        }
+
+        .signature {
+            text-align: right;
+            font-weight: bold;
+        }
+
+        /* Print Specifics */
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .page {
+                box-shadow: none;
+                margin: 0;
+                width: 100%;
+                height: auto;
+            }
+            .no-print {
+                display: none;
+            }
+        }
+
+        /* Helper for user */
+        .instructions {
+            background: #dbeafe;
+            border: 1px solid #3b82f6;
+            color: #1e40af;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            font-family: sans-serif;
+            font-size: 14px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Instructions for the user (Hidden in Print) -->
+    <div class="instructions no-print">
+        <strong>Instructions:</strong><br>
+        1. Rename your image file to <strong>"profile_photo.png"</strong> and place it in the same folder as this HTML file.<br>
+        2. Press <strong>Ctrl + P</strong> (or Cmd + P) to print and select <strong>"Save as PDF"</strong>.
+    </div>
+
+    <div class="page">
+        <!-- Header -->
+        <header>
+            <!-- UPDATED: Uses 'profile_photo.png' now -->
+            <img src="profile_photo.png" alt="Manish Kumar" class="profile-photo">
+
+            <h1>Manish Kumar</h1>
+            <div class="header-details">
+                <p><strong>S/O Ram Pravesh Kumar</strong></p>
+                <p>Vill- Tetariya, P.S- Silao, Molnadih</p>
+                <p>Dist- Nalanda, Bihar - 803116</p>
+                <p><strong>Date of Birth:</strong> 28/02/2003</p>
+                <p><strong>Email:</strong> MK5651683@gmail.com</p>
+                <p><strong>Mobile:</strong> 6200017599</p>
+            </div>
+        </header>
+
+        <!-- Objective -->
+        <section class="section">
+            <h2>Objective</h2>
+            <p>
+                Seeking a career that is challenging and interesting, and lets me work on the leading areas of technology.
+                I aim to secure a position that gives me opportunities to learn, innovate, and enhance my skills and strengths
+                in conjunction with company goals and objectives.
+            </p>
+        </section>
+
+        <!-- Academic Details -->
+        <section class="section">
+            <h2>Academic Details</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 25%;">Degree / Course</th>
+                        <th style="width: 35%;">Institution / Board</th>
+                        <th style="width: 15%;">Year</th>
+                        <th style="width: 25%;">Percentage / Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Graduation (B.Sc. Hons)</strong><br>Botany</td>
+                        <td>Maha Bodhi College, Nalanda<br>(Patliputra University, Patna)</td>
+                        <td class="center">2023</td>
+                        <td class="center">1st Class<br>(70.9%)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Intermediate (12th)</strong><br>Science</td>
+                        <td>P.T.J.M. College, Rajgir<br>(BSEB Patna)</td>
+                        <td class="center">2020</td>
+                        <td class="center">2nd Division<br>(285 Marks)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Matriculation (10th)</strong></td>
+                        <td>Vidya Jyoti School, Nalanda<br>(CBSE Board)</td>
+                        <td class="center">2018</td>
+                        <td class="center">Passed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Professional Qualification (Replaces Work Experience for Fresher) -->
+        <section class="section">
+            <h2>Professional Qualification</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Institute</th>
+                        <th>Year</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>DCA</strong><br>(Diploma in Computer Application)</td>
+                        <td>Wizard-Tech Computer Academy<br>(Muskaan Computer Education Centre)</td>
+                        <td class="center">2022</td>
+                        <td class="center">Very Good (82%)</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 5px; font-weight: bold; margin-left: 2px;">Modules Covered:</p>
+            <ul style="margin-top: 5px;">
+                <li><strong>IT Fundamentals:</strong> Internet, Networking, Multimedia</li>
+                <li><strong>Operating Systems:</strong> MS-DOS, MS-Windows 10</li>
+                <li><strong>Office Package:</strong> MS-Word, MS-Excel, MS-Power Point</li>
+                <li><strong>Database & Web:</strong> MS-Access, HTML</li>
+            </ul>
+        </section>
+
+        <!-- Skills -->
+        <section class="section">
+            <h2>Skills</h2>
+            <ul>
+                <li>Proficient in <strong>MS Office</strong> (Word, Excel, PowerPoint)</li>
+                <li>Good understanding of <strong>Internet & Networking</strong></li>
+                <li>Basic knowledge of <strong>HTML</strong> & Web Technologies</li>
+                <li>Data Entry and Management (MS-Access)</li>
+                <li>Strong adaptability to new technologies</li>
+            </ul>
+        </section>
+
+        <!-- Strength -->
+        <section class="section">
+            <h2>Strength</h2>
+            <ul>
+                <li>Hardworking and Punctual</li>
+                <li>Curious to learn new things</li>
+                <li>Ability to work effectively in a team</li>
+                <li>Accepting weaknesses and actively trying to improve them</li>
+            </ul>
+        </section>
+
+        <!-- Hobbies -->
+        <section class="section">
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Listening to Music</li>
+                <li>Traveling and exploring new places</li>
+                <li>Learning about new computer technologies</li>
+            </ul>
+        </section>
+
+        <!-- Declaration -->
+        <section class="section declaration">
+            <h2>Declaration</h2>
+            <p>
+                I hereby declare that all the information mentioned above is true and complete to the best of my knowledge and belief.
+            </p>
+        </section>
+
+        <!-- Signature Block -->
+        <div class="signature-block">
+            <div class="place-date">
+                <p><strong>Place:</strong> Nalanda, Bihar</p>
+                <p><strong>Date:</strong> _________________</p>
+            </div>
+            <div class="signature">
+                <p>(Manish Kumar)</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
